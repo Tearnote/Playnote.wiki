@@ -1,0 +1,3 @@
+_Playnote_ is a BMS player - a software that can be used to preview songs and charts created in the [Be-Music Source](https://en.wikipedia.org/wiki/Be-Music_Source) format, as well as play the charts manually as a rhythm game to compete for clears and scores.
+
+This wiki contains instructions for players, as well as information about the project itself. Use the dropdowns on the side to enter the relevant section.
