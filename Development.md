@@ -1,4 +1,16 @@
-This page features write-ups on parts of _Playnote_'s codebase.
+This page features information helpful for understanding and expanding _Playnote_'s codebase.
+
+## External resources
+
+The most important resource for implementing the BMS format is [hitkey's write-up](https://hitkey.nekokan.dyndns.info/cmds.htm). It can be a bit confusing due to machine translation, but the wealth of information is unparalleled.
+
+Other BMS players commonly used by the western community:
+
+- [Lunatic Rave 2](https://lr2.sakura.ne.jp/index2.html): The de-facto golden standard. Old and buggy, but highly respected for single-handedly popularizing BMS.
+- [beatoraja](https://github.com/exch-bms2/beatoraja) (and [its western fork](https://github.com/seraxis/lr2oraja-endlessdream)): A newer player written in Java. Introduces some modern features, and is highly customizable.
+- [Bemuse](https://bemuse.ninja/): A BMS player for the web. Requires no install and bundles some songs, making it the most accessible way to play BMS thus far.
+
+wcko87's [English beatoraja guide](https://wcko87.github.io/beatoraja-english-guide/) has lots of information about BMS in general, and links to places where one can find songs to play.
 
 ## BMS chart pipeline
 
