@@ -1,6 +1,6 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23), including [C++20 modules](https://en.cppreference.com/w/cpp/language/modules.html). Due to immature support for modules in major compilers, building currently requires [Clang](https://clang.llvm.org/), version 19 or newer.
+The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23), including [C++20 modules](https://en.cppreference.com/w/cpp/language/modules.html). Due to immature support for modules in major compilers, building currently requires [Clang](https://clang.llvm.org/), version 19 or newer, and the GNU `libstdc++`.
 
 At the moment the game only builds on Linux. Support for Windows builds is coming shortly, and will require a Clang toolchain such as the one in [MSYS2](https://www.msys2.org/).
 
