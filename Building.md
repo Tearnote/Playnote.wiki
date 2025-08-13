@@ -1,14 +1,13 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23), including [C++20 modules](https://en.cppreference.com/w/cpp/language/modules.html). Due to immature support for modules in major compilers, building currently requires [Clang](https://clang.llvm.org/), version 19 or newer, and the GNU `libstdc++`.
+The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses the [Clang](https://clang.llvm.org/) 20 compiler.
 
-At the moment the game only builds on Linux. Support for Windows builds is coming shortly, and will require a Clang toolchain such as the one in [MSYS2](https://www.msys2.org/).
+At the moment the game only builds on Linux. Support for Windows builds is coming shortly, and will require a Linux-like toolchain such as [MSYS2](https://www.msys2.org/).
 
 ## Dependencies
 
 These dependencies are required to be installed locally. Remember to install the `-devel` version, if your distribution provides them.
 
-- [Clang](https://clang.llvm.org/) and [lld](https://lld.llvm.org/) ([Apache](https://github.com/llvm/llvm-project/blob/main/LICENSE.TXT))
 - [Boost](https://www.boost.org/) ([Boost](https://www.boost.org/doc/user-guide/bsl.html))
 - [OpenSSL](https://openssl-library.org/) ([Apache](https://github.com/openssl/openssl?tab=Apache-2.0-1-ov-file#readme))
 - [ICU](https://icu.unicode.org/) ([Unicode](https://github.com/unicode-org/icu/blob/main/LICENSE))
@@ -33,6 +32,6 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 
 Follow the standard CMake build process:
 
-```cmake -G "Ninja Multi-Config" -D CMAKE_C_COMPILER=clang -D CMAKE_CXX_COMPILER=clang++ -B build```
+```cmake -G "Ninja Multi-Config" -B build```
 
 ```cmake --build build --config Release```
