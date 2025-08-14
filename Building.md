@@ -15,6 +15,7 @@ These dependencies are required to be installed locally. Remember to install the
 - [glfw](https://www.glfw.org/) ([zlib](https://www.glfw.org/license.html))
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
 - [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING))
+- [oneTBB](https://github.com/uxlfoundation/oneTBB) ([Apache](https://github.com/uxlfoundation/oneTBB/blob/master/LICENSE.txt))
 
 The following dependencies are downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
 
