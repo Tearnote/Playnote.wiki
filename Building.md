@@ -1,6 +1,6 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses the [Clang](https://clang.llvm.org/) 20 compiler.
+The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC 15 and Clang 20.
 
 At the moment the game only builds on Linux. Support for Windows builds is coming shortly, and will require a Linux-like toolchain such as [MSYS2](https://www.msys2.org/).
 
