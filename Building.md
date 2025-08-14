@@ -27,6 +27,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [tracy](https://github.com/wolfpld/tracy) ([BSD](https://github.com/wolfpld/tracy?tab=License-1-ov-file#readme))
 - [cpp-channel](https://blog.andreiavram.ro/cpp-channel-thread-safe-container-share-data-threads/) ([MIT](https://github.com/andreiavrammsd/cpp-channel?tab=MIT-1-ov-file))
 - [Dear ImGui](https://github.com/ocornut/imgui) ([MIT](https://github.com/ocornut/imgui?tab=MIT-1-ov-file#readme))
+- [Signalsmith Basics](https://github.com/Signalsmith-Audio/basics) ([MIT](https://github.com/Signalsmith-Audio/basics?tab=MIT-1-ov-file#readme))
 
 ## Building
 
