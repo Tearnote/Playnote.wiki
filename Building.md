@@ -2,7 +2,7 @@
 
 The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC 15 and Clang 20.
 
-At the moment the game only builds on Linux. Support for Windows builds is coming shortly, and will require a Linux-like toolchain such as [MSYS2](https://www.msys2.org/).
+The game is built on Windows and Linux (audio on Windows is WIP.) Windows builds use MinGw and Clang via [MSYS2](https://www.msys2.org/). MSVC is broken and unsupported.
 
 ## Dependencies
 
@@ -15,7 +15,6 @@ These dependencies are required to be installed locally. Remember to install the
 - [glfw](https://www.glfw.org/) ([zlib](https://www.glfw.org/license.html))
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
 - [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING))
-- [oneTBB](https://github.com/uxlfoundation/oneTBB) ([Apache](https://github.com/uxlfoundation/oneTBB/blob/master/LICENSE.txt))
 
 The following dependencies are downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
 
