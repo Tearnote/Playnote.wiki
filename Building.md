@@ -1,6 +1,6 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC on Linux and Clang-CL on Windows.
+The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC on Linux and [Clang-CL](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) on Windows.
 
 ## Dependencies
 
