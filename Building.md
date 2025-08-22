@@ -1,12 +1,10 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC 15 and Clang 20.
-
-The game is built on Windows and Linux (audio on Windows is WIP.) Windows builds use MinGw and Clang via [MSYS2](https://www.msys2.org/). MSVC is broken and unsupported.
+The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC on Linux and Clang-CL on Windows.
 
 ## Dependencies
 
-These dependencies are required to be installed locally. Remember to install the `-devel` version, if your distribution provides them.
+These dependencies are required to be installed locally. Remember to install the `-devel` version, if your distribution provides them. On Windows, all these dependencies are listed in the `vcpkg.json` manifest.
 
 - [Boost](https://www.boost.org/) ([Boost](https://www.boost.org/doc/user-guide/bsl.html))
 - [OpenSSL](https://openssl-library.org/) ([Apache](https://github.com/openssl/openssl?tab=Apache-2.0-1-ov-file#readme))
@@ -14,7 +12,7 @@ These dependencies are required to be installed locally. Remember to install the
 - [Vulkan SDK](https://www.lunarg.com/vulkan-sdk/) (with [glslc](https://github.com/google/shaderc) and [glslangValidator](https://github.com/KhronosGroup/glslang)) ([various licenses](https://vulkan.lunarg.com/software/license/vulkan-1.4.313.0-linux-license-summary.txt))
 - [glfw](https://www.glfw.org/) ([zlib](https://www.glfw.org/license.html))
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
-- [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING))
+- [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING)) (Linux-only)
 
 The following dependencies are downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
 
