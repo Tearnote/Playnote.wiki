@@ -4,7 +4,7 @@ The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2
 
 ## Dependencies
 
-These dependencies are required to be installed locally. Remember to install the `-devel` version, if your distribution provides them. On Windows, all these dependencies are listed in the `vcpkg.json` manifest (use `x64-windows-static` triplet).
+These dependencies are required to be installed locally. Remember to install the `-devel` version, if your distribution provides them. On Windows, all these dependencies (except for the Vulkan SDK, which needs to be installed separately) are listed in the `vcpkg.json` manifest (use `x64-windows-static` triplet).
 
 - [Boost](https://www.boost.org/) ([Boost](https://www.boost.org/doc/user-guide/bsl.html))
 - [OpenSSL](https://openssl-library.org/) ([Apache](https://github.com/openssl/openssl?tab=Apache-2.0-1-ov-file#readme))
