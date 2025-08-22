@@ -34,4 +34,4 @@ On Linux, follow the standard CMake build process:
 
 ```cmake --build build --config Release```
 
-On Windows, I recommend using an IDE like [CLion](https://www.jetbrains.com/clion/) (free for non-commercial use) to set up the Clang-CL toolchain with Vcpkg integration.
+On Windows, I recommend using an IDE like [CLion](https://www.jetbrains.com/clion/) (free for non-commercial use) to set up the Clang-CL toolchain (installed via [VS Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022)) with [vcpkg](https://vcpkg.io/en/) integration.
