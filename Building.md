@@ -28,8 +28,10 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 
 ## Building
 
-Follow the standard CMake build process:
+On Linux, follow the standard CMake build process:
 
 ```cmake -G "Ninja Multi-Config" -B build```
 
 ```cmake --build build --config Release```
+
+On Windows, I recommend using an IDE like [CLion](https://www.jetbrains.com/clion/) (free for non-commercial use) to set up the Clang-CL toolchain with Vcpkg integration.
