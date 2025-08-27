@@ -9,7 +9,7 @@ These dependencies are required to be installed locally. Remember to install the
 - [Boost](https://www.boost.org/) ([Boost](https://www.boost.org/doc/user-guide/bsl.html))
 - [OpenSSL](https://openssl-library.org/) ([Apache](https://github.com/openssl/openssl?tab=Apache-2.0-1-ov-file#readme))
 - [ICU](https://icu.unicode.org/) ([Unicode](https://github.com/unicode-org/icu/blob/main/LICENSE))
-- [Vulkan] libraries (https://www.lunarg.com/vulkan-sdk/) ([various licenses](https://vulkan.lunarg.com/software/license/vulkan-1.4.313.0-linux-license-summary.txt))
+- [Vulkan] (https://www.lunarg.com/vulkan-sdk/) libraries ([various licenses](https://vulkan.lunarg.com/software/license/vulkan-1.4.313.0-linux-license-summary.txt))
 - [glslc](https://github.com/google/shaderc) ([Apache](https://github.com/google/shaderc?tab=License-1-ov-file#readme))
 - [glfw](https://www.glfw.org/) ([zlib](https://www.glfw.org/license.html))
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
