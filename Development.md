@@ -26,7 +26,7 @@ Input is polled at the maximum possible rate without busylooping, providing mill
 
 This is solved by accepting the latency of the system. We concede that at any given time the audio will be late by anything between 0ms and the size of the buffer, and therefore we're unable to reliably take into account any events that happened in that window. We can ensure input events are beyond this window by artificially delaying them by a time equal to the audio latency. Now, every time the audio callback begins processing another buffer, the input events will be somewhere between now and now + buffer size, and can be passed to the BMS cursor at the exact right moment. The added latency lets us amortize the quantization of audio playback into increments of buffers, and simulate it being a continuous process.
 
-The render thread is entirely uninvolved in input or audio processing at any point. Thus, the game feel is naturally framerate-independent.
+The render thread is entirely uninvolved in input or audio processing. Thus, the game feel is naturally framerate-independent, and there is no downside to enabling VSync.
 
 ## BMS chart pipeline
 
