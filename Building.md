@@ -14,6 +14,7 @@ These dependencies are required to be installed locally. Remember to install the
 - [glfw](https://www.glfw.org/) ([zlib](https://www.glfw.org/license.html))
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
 - [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING)) (Linux-only)
+- [libarchive](https://www.libarchive.org/) ([New BSD](https://raw.githubusercontent.com/libarchive/libarchive/master/COPYING))
 
 The following dependencies are downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
 
@@ -26,6 +27,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [cpp-channel](https://blog.andreiavram.ro/cpp-channel-thread-safe-container-share-data-threads/) ([MIT](https://github.com/andreiavrammsd/cpp-channel?tab=MIT-1-ov-file))
 - [Dear ImGui](https://github.com/ocornut/imgui) ([MIT](https://github.com/ocornut/imgui?tab=MIT-1-ov-file#readme))
 - [Signalsmith Basics](https://github.com/Signalsmith-Audio/basics) ([MIT](https://github.com/Signalsmith-Audio/basics?tab=MIT-1-ov-file#readme))
+- [toml++](https://marzer.github.io/tomlplusplus/) ([MIT](https://github.com/marzer/tomlplusplus/blob/master/LICENSE))
 
 ## Building
 
