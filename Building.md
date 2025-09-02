@@ -1,6 +1,6 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC on Linux and [Clang-CL](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) on Windows.
+The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC on Linux and [clang-cl](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) on Windows.
 
 ## Dependencies
 
@@ -28,6 +28,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [Dear ImGui](https://github.com/ocornut/imgui) ([MIT](https://github.com/ocornut/imgui?tab=MIT-1-ov-file#readme))
 - [Signalsmith Basics](https://github.com/Signalsmith-Audio/basics) ([MIT](https://github.com/Signalsmith-Audio/basics?tab=MIT-1-ov-file#readme))
 - [toml++](https://marzer.github.io/tomlplusplus/) ([MIT](https://github.com/marzer/tomlplusplus/blob/master/LICENSE))
+- [magic_enum](https://github.com/Neargye/magic_enum/tree/master) ([MIT](https://github.com/Neargye/magic_enum/tree/master?tab=MIT-1-ov-file#readme))
 
 ## Building
 
@@ -37,4 +38,6 @@ On Linux, follow the standard CMake build process:
 
 ```cmake --build build --config Release```
 
-On Windows, I recommend using an IDE like [CLion](https://www.jetbrains.com/clion/) (free for non-commercial use) to set up the Clang-CL toolchain (installed via [VS Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022)) with [vcpkg](https://vcpkg.io/en/) integration.
+On Windows, I recommend using an IDE like [CLion](https://www.jetbrains.com/clion/) (free for non-commercial use) to set up the clang-cl toolchain (installed via [VS Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022)) with [vcpkg](https://vcpkg.io/en/) integration.
+
+The [GitHub Actions workflows](https://github.com/Tearnote/Playnote/tree/main/.github/workflows) might be of help with setting up the build environment from scratch.
