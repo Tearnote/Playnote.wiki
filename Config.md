@@ -41,7 +41,7 @@ Example log entry:
 
 Example bindings for these controllers:
 
-```
+```toml
 con_14k_p1_1 = '03000000cf1c00004880000011010000;0;0'
 con_14k_p1_2 = '03000000cf1c00004880000011010000;0;1'
 con_14k_p1_3 = '03000000cf1c00004880000011010000;0;2'
@@ -54,7 +54,7 @@ con_14k_p2_3 = '03000000cf1c00004880000011010000;1;2'
 
 `con_*_analog`: Controller bindings for analogue turntables. Same format as buttons, but the last value is the ID of the axis. For example:
 
-```
+```toml
 con_7k_s_analog = '03000000cf1c00004880000011010000;0;0'
 ```
 
