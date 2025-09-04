@@ -1,5 +1,9 @@
 The `config.toml` file, generated after initial start-up, contains *Playnote* configuration. This file may be manually modified while the game is closed. To restore a setting to defaults, remove it from the config; it will be regenerated with a default value next time the game is closed. Until an in-game menu is added, the entries in the `config.toml` file are explained here. Please note that the order of sections and entries in the config file is arbitrary.
 
+## `[system]`
+
+`attach_console`: Whether to create a console window for printing the logs into, in addition to the file. Windows-only; Linux always prints logs to `stdout`/`stderr`.
+
 ## `[pipewire]`
 
 `buffer_size`: Size of the audio buffer on Linux, in samples. Set to the smallest value your system can handle without audio glitches to minimize audio latency. If you hear pops, buzzing, or pauses, increase the value. Audio latency is equal to `buffer_size * sample_rate * 1000` milliseconds; `sample_rate` is typically 44100 or 48000.
@@ -21,6 +25,8 @@ The `config.toml` file, generated after initial start-up, contains *Playnote* co
 - `Fifo`: Render a frame, then wait for the next screen refresh. High video latency, but saves energy.
 
 `frames_in_flight`: The number of frames that can be prepared in advance. Valid values are 1 or more. Higher values are more resilient to performance spikes at the cost of video latency. The value of 1 requires significantly more power for the lowest possible latency; it is sometimes known as "hard sync."
+
+`validation_enabled`: Whether to enable [Vulkan validation layers](https://github.com/KhronosGroup/Vulkan-ValidationLayers). Useful for debugging graphics issues.
 
 ## `[controls]`
 
