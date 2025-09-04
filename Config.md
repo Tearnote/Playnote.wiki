@@ -24,7 +24,43 @@ The `config.toml` file, generated after initial start-up, contains *Playnote* co
 
 ## `[controls]`
 
-The entries here control keyboard configuration for each supported playstyle, and should be self-explanatory. The valid values are names of `KeyCode` enum values from [lib/glfw](https://github.com/Tearnote/Playnote/blob/main/src/lib/glfw.hpp).
+`kb_*`: The entries here control keyboard configuration for each supported playstyle, and should be self-explanatory. The valid values are names of `KeyCode` enum values from [lib/glfw](https://github.com/Tearnote/Playnote/blob/main/src/lib/glfw.hpp).
+
+`con_*`: These are controller button bindings. A value takes the form of `GUID;Index;Button`:
+
+- GUID: The OS identifier of the controller. They are listed alongside controller names at startup.
+- Index: Starts at 0. If there are duplicate GUIDs (for example because multiple controllers of the same model are connected), the number is incremented for each one. This number will persist as controllers are reconnected during a single session, but might change if they are plugged in in a different order, or plugged into different ports. This is an unavoidable, fundamental limitation of USB HID. Logged together with the GUID.
+- Button: The ID of the button, starting at 0.
+
+Example log entry:
+
+```
+12:17:15.251 [INF] [Global] Controller connected: "Konami Amusement beatmania IIDX controller premium model", ID: 03000000cf1c00004880000011010000;0
+12:17:15.251 [INF] [Global] Controller connected: "Konami Amusement beatmania IIDX controller premium model", ID: 03000000cf1c00004880000011010000;1
+```
+
+Example bindings for these controllers:
+
+```
+con_14k_p1_1 = '03000000cf1c00004880000011010000;0;0'
+con_14k_p1_2 = '03000000cf1c00004880000011010000;0;1'
+con_14k_p1_3 = '03000000cf1c00004880000011010000;0;2'
+# And so on...
+con_14k_p2_1 = '03000000cf1c00004880000011010000;1;0'
+con_14k_p2_2 = '03000000cf1c00004880000011010000;1;1'
+con_14k_p2_3 = '03000000cf1c00004880000011010000;1;2'
+# And so on...
+```
+
+`con_*_analog`: Controller bindings for analogue turntables. Same format as buttons, but the last value is the ID of the axis. For example:
+
+```
+con_7k_s_analog = '03000000cf1c00004880000011010000;0;0'
+```
+
+`debounce_duration`: After an input happens, any further inputs for the same key are ignored for this duration. In milliseconds. This helps prevent duplicate inputs from unreliable input devices, with zero effect on latency.
+
+`turntable_stop_timeout`: The amount of time it takes for an analogue turntable to be considered stopped. This helps prevent spurious inputs from loose turntables as they slow down and the axis value starts updating more slowly, or with rotations that were very slow to begin with. In milliseconds.
 
 ## `[gameplay]`
 
