@@ -4,6 +4,14 @@ The `config.toml` file, generated after initial start-up, contains *Playnote* co
 
 `attach_console`: Whether to create a console window for printing the logs into, in addition to the file. Windows-only; Linux always prints logs to `stdout`/`stderr`.
 
+## `[logging]`
+
+The logging levels for each subsystem, for logs written into the console and the log file. Valid values are `Trace`, `Debug`, `Info`, `Warning`, `Error` and `Critical`.
+
+`general`: The majority of logs.
+`graphics`: The graphics subsystem.
+`bms_build`: Logs generated during conversion of a BMS file to IR (parsing.)
+
 ## `[pipewire]`
 
 `buffer_size`: Size of the audio buffer on Linux, in samples. Set to the smallest value your system can handle without audio glitches to minimize audio latency. If you hear pops, buzzing, or pauses, increase the value. Audio latency is equal to `buffer_size * sample_rate * 1000` milliseconds; `sample_rate` is typically 44100 or 48000.
