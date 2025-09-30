@@ -29,6 +29,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [Signalsmith Basics](https://github.com/Signalsmith-Audio/basics) ([MIT](https://github.com/Signalsmith-Audio/basics?tab=MIT-1-ov-file#readme))
 - [toml++](https://marzer.github.io/tomlplusplus/) ([MIT](https://github.com/marzer/tomlplusplus/blob/master/LICENSE))
 - [magic_enum](https://github.com/Neargye/magic_enum/tree/master) ([MIT](https://github.com/Neargye/magic_enum/tree/master?tab=MIT-1-ov-file#readme))
+- [zpp_bits](https://github.com/eyalz800/zpp_bits) ([MIT](https://github.com/eyalz800/zpp_bits?tab=MIT-1-ov-file))
 
 ## Building
 
