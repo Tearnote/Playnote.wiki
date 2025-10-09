@@ -4,4 +4,4 @@ _Playnote_ is a **BMS player**. This means that it handles the [Be-Music Source]
 
 ## Motivation
 
-Detailed in a [Progress Report #1](https://tear.moe/playnote-progress-report-1/)!
+Detailed in [Progress Report #1](https://tear.moe/playnote-progress-report-1/)!
