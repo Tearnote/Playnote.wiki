@@ -8,11 +8,15 @@ The `config.toml` file, generated after initial start-up, contains *Playnote* co
 
 The logging levels for each subsystem, for logs written into the console and the log file. Valid values are `Trace`, `Debug`, `Info`, `Warning`, `Error` and `Critical`.
 
-`general`: The majority of logs.
+`general`: Top-level messages.
 
-`graphics`: The graphics subsystem.
+`input`: Window messages, controller events.
 
-`bms_build`: Logs generated during conversion of a BMS file to IR (parsing.)
+`render`: GPU device, Vulkan, vuk, renderer.
+
+`audio`: Audio device and mixer.
+
+`library`: BMS chart library.
 
 ## `[pipewire]`
 
