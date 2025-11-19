@@ -1,8 +1,8 @@
-The `config.toml` file, generated after initial start-up, contains *Playnote* configuration. This file may be manually modified while the game is closed. To restore a setting to defaults, remove it from the config; it will be regenerated with a default value next time the game is closed. Until an in-game menu is added, the entries in the `config.toml` file are explained here. Please note that the order of sections and entries in the config file is arbitrary.
+The `config.toml` file, generated after initial start-up, contains *Playnote* configuration. This file may be manually modified while the game is closed. To restore a setting to defaults, remove it from the config; it will be regenerated with a default value next time the game is closed. Until an in-game settings menu is added, the entries in the `config.toml` file will be explained here for manual editing. The order of sections and entries in the config file is arbitrary, and is likely to change each startup as the [TOML](https://toml.io/en/) format itself isn't order-preserving.
 
 ## `[system]`
 
-`attach_console`: Whether to create a console window for printing the logs into, in addition to the file. Windows-only; Linux always prints logs to `stdout`/`stderr`.
+`attach_console`: Whether to create a console window for printing the logs into, in addition to the log file. Windows-only; Linux always prints logs to `stdout`/`stderr`.
 
 ## `[logging]`
 
@@ -32,13 +32,9 @@ The logging levels for each subsystem, for logs written into the console and the
 
 ## `[vulkan]`
 
-`present_mode`: The swapchain presentation method to use; colloquially known as "VSync."
+`swapchain_image_count`: The number of images to use for swapchain buffering. Values from 1 to 3 are commonly known as "single buffering", "double buffering" and "triple buffering", respectively. Decreasing this value improves video latency at the cost of performance. The windowing system might ignore this value, in which case a warning will be printed to the logs.
 
-- `Immediate`: Render as rapidly as possible, and show each frame immediately. Lowest video latency but might exhibit tearing, especially on screens without [adaptive sync](https://en.wikipedia.org/wiki/Variable_refresh_rate), and uses all available GPU power. Also known as "VSync off."
-- `Mailbox`: Render as rapidly as possible, and show the most recent frame on each screen refresh. Low video latency, but uses all available GPU power.
-- `Fifo`: Render a frame, then wait for the next screen refresh. High video latency, but saves energy.
-
-`frames_in_flight`: The number of frames that can be prepared in advance. Valid values are 1 or more. Higher values are more resilient to performance spikes at the cost of video latency. The value of 1 requires significantly more power for the lowest possible latency; it is sometimes known as "hard sync."
+`low_latency`: Whether to sleep on the render thread in an attempt to prepare the visuals as close as possible to the next refresh, analogously to [NVIDIA Reflex](https://www.nvidia.com/en-us/geforce/news/reflex-low-latency-platform/). Disable if experiencing stuttering or low framerates.
 
 `validation_enabled`: Whether to enable [Vulkan validation layers](https://github.com/KhronosGroup/Vulkan-ValidationLayers). Useful for debugging graphics issues.
 
@@ -48,7 +44,7 @@ The logging levels for each subsystem, for logs written into the console and the
 
 `con_*`: These are controller button bindings. A value takes the form of `GUID;Index;Button`:
 
-- GUID: The OS identifier of the controller. They are listed alongside controller names at startup.
+- GUID: The OS identifier of the controller. They are listed in the logs alongside controller names at startup.
 - Index: Starts at 0. If there are duplicate GUIDs (for example because multiple controllers of the same model are connected), the number is incremented for each one. This number will persist as controllers are reconnected during a single session, but might change if they are plugged in in a different order, or plugged into different ports. This is an unavoidable, fundamental limitation of USB HID. Logged together with the GUID.
 - Button: The ID of the button, starting at 0.
 
