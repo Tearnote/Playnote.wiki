@@ -1,6 +1,6 @@
 ## Environment
 
-The code is written in cutting-edge [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Development currently uses GCC on Linux and [clang-cl](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) on Windows.
+The code currently targets cross-platform [C++23](https://en.wikipedia.org/wiki/C%2B%2B23). Supported targets are Linux via GCC, and Windows via [clang-cl](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170).
 
 ## Dependencies
 
@@ -10,7 +10,6 @@ These dependencies are required to be installed locally. Remember to install the
 - [OpenSSL](https://openssl-library.org/) ([Apache](https://github.com/openssl/openssl?tab=Apache-2.0-1-ov-file#readme))
 - [ICU](https://icu.unicode.org/) ([Unicode](https://github.com/unicode-org/icu/blob/main/LICENSE))
 - [Vulkan](https://www.lunarg.com/vulkan-sdk/) libraries ([various licenses](https://vulkan.lunarg.com/software/license/vulkan-1.4.313.0-linux-license-summary.txt))
-- [glslc](https://github.com/google/shaderc) ([Apache](https://github.com/google/shaderc?tab=License-1-ov-file#readme))
 - [glfw](https://www.glfw.org/) ([zlib](https://www.glfw.org/license.html))
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
 - [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING)) (Linux-only)
@@ -31,6 +30,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [zpp_bits](https://github.com/eyalz800/zpp_bits) ([MIT](https://github.com/eyalz800/zpp_bits?tab=MIT-1-ov-file))
 - [readerwriterqueue](https://github.com/cameron314/readerwriterqueue) ([BSD](https://github.com/cameron314/readerwriterqueue?tab=License-1-ov-file#readme))
 - [concurrentqueue](https://github.com/cameron314/concurrentqueue) ([BSD/Boost](https://github.com/cameron314/concurrentqueue?tab=License-1-ov-file#readme))
+- [Slang](https://github.com/shader-slang/slang) (`slangc` compiler binary only) ([Apache](https://github.com/shader-slang/slang?tab=License-1-ov-file#readme))
 
 ## Building
 
