@@ -14,6 +14,9 @@ These dependencies are required to be installed locally. Remember to install the
 - [FFmpeg](https://ffmpeg.org/) ([LGPL](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md))
 - [libpipewire](https://pipewire.org/) ([MIT](https://gitlab.freedesktop.org/pipewire/pipewire/-/blob/master/COPYING)) (Linux-only)
 - [libarchive](https://www.libarchive.org/) ([New BSD](https://raw.githubusercontent.com/libarchive/libarchive/master/COPYING))
+- [HarfBuzz](https://harfbuzz.github.io/) ([Old MIT](https://github.com/harfbuzz/harfbuzz?tab=License-1-ov-file#readme))
+- [Freetype](https://freetype.org/) (`msdf-atlas-gen` dependency) ([Freetype](https://gitlab.freedesktop.org/freetype/freetype/-/blob/master/docs/FTL.TXT))
+- [libpng](https://www.libpng.org/pub/png/libpng.html) ([zlib](https://www.libpng.org/pub/png/src/libpng-LICENSE.txt))
 
 The following dependencies are downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
 
@@ -32,6 +35,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [concurrentqueue](https://github.com/cameron314/concurrentqueue) ([BSD/Boost](https://github.com/cameron314/concurrentqueue?tab=License-1-ov-file#readme))
 - [Slang](https://github.com/shader-slang/slang) (`slangc` compiler binary only) ([Apache](https://github.com/shader-slang/slang?tab=License-1-ov-file#readme))
 - [plf::colony](https://github.com/mattreecebentley/plf_colony) ([Zlib](https://github.com/mattreecebentley/plf_colony?tab=Zlib-1-ov-file))
+- [msdf-atlas-gen](https://github.com/Chlumsky/msdf-atlas-gen) ([MIT](https://github.com/Chlumsky/msdf-atlas-gen?tab=MIT-1-ov-file#readme))
 
 ## Building
 
