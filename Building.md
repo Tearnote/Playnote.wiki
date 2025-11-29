@@ -4,7 +4,7 @@ The code currently targets cross-platform [C++23](https://en.wikipedia.org/wiki/
 
 ## Dependencies
 
-These dependencies are required to be installed locally. Remember to install the `-devel` version, if your distribution provides them. On Windows, these dependencies are handled by vcpkg in manifest mode (use the `x64-windows-static` triplet).
+These dependencies are required to be installed locally in order to build from source. On Windows, these dependencies are handled by vcpkg in manifest mode (use the `x64-windows-static` triplet).
 
 - [Boost](https://www.boost.org/) ([Boost](https://www.boost.org/doc/user-guide/bsl.html))
 - [OpenSSL](https://openssl-library.org/) ([Apache](https://github.com/openssl/openssl?tab=Apache-2.0-1-ov-file#readme))
