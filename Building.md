@@ -34,7 +34,7 @@ The following dependencies are downloaded via CMake [FetchContent](https://cmake
 - [readerwriterqueue](https://github.com/cameron314/readerwriterqueue) ([BSD](https://github.com/cameron314/readerwriterqueue?tab=License-1-ov-file#readme))
 - [concurrentqueue](https://github.com/cameron314/concurrentqueue) ([BSD/Boost](https://github.com/cameron314/concurrentqueue?tab=License-1-ov-file#readme))
 - [Slang](https://github.com/shader-slang/slang) (`slangc` compiler binary only) ([Apache](https://github.com/shader-slang/slang?tab=License-1-ov-file#readme))
-- [plf::colony](https://github.com/mattreecebentley/plf_colony) ([Zlib](https://github.com/mattreecebentley/plf_colony?tab=Zlib-1-ov-file))
+- [plf::colony](https://github.com/mattreecebentley/plf_colony) ([zlib](https://github.com/mattreecebentley/plf_colony?tab=Zlib-1-ov-file))
 - [msdf-atlas-gen](https://github.com/Chlumsky/msdf-atlas-gen) ([MIT](https://github.com/Chlumsky/msdf-atlas-gen?tab=MIT-1-ov-file#readme))
 
 ## Building
