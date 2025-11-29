@@ -16,7 +16,7 @@ These dependencies are required to be installed locally. Remember to install the
 - [libarchive](https://www.libarchive.org/) ([New BSD](https://raw.githubusercontent.com/libarchive/libarchive/master/COPYING))
 - [HarfBuzz](https://harfbuzz.github.io/) ([Old MIT](https://github.com/harfbuzz/harfbuzz?tab=License-1-ov-file#readme))
 - [Freetype](https://freetype.org/) (`msdf-atlas-gen` dependency) ([Freetype](https://gitlab.freedesktop.org/freetype/freetype/-/blob/master/docs/FTL.TXT))
-- [libpng](https://www.libpng.org/pub/png/libpng.html) ([zlib](https://www.libpng.org/pub/png/src/libpng-LICENSE.txt))
+- [libpng](https://www.libpng.org/pub/png/libpng.html) (`msdf-atlas-gen` dependency) ([zlib](https://www.libpng.org/pub/png/src/libpng-LICENSE.txt))
 
 The following dependencies are downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html):
 
