@@ -106,7 +106,8 @@ cd ../Playnote
 cmake -B build -G "Ninja Multi-Config" -DCMAKE_TOOLCHAIN_FILE=../vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 
-### Build (can replace `Release` with `Debug` or `RelWithDebInfo`)
+### Build
+Can replace `Release` with `Debug` or `RelWithDebInfo`.
 ```
 cmake --build build --config Release
 ```
