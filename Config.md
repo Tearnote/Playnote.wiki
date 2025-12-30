@@ -8,7 +8,7 @@ The `config.toml` file, generated after initial start-up, contains *Playnote* co
 
 The logging levels for each subsystem, for logs written into the console and the log file. Valid values are `Trace`, `Debug`, `Info`, `Warning`, `Error` and `Critical`.
 
-`general`: Top-level messages.
+`global`: Top-level messages.
 
 `input`: Window messages, controller events.
 
@@ -30,13 +30,17 @@ The logging levels for each subsystem, for logs written into the console and the
 
 `custom_latency`: The value to use if `use_custom_latency` is `true`, in milliseconds. Please note that in shared mode, even if the value is accepted, the buffer size offered by the driver and reported in the log file may be larger.
 
-## `[vulkan]`
+## `[graphics]`
 
 `swapchain_image_count`: The number of images to use for swapchain buffering. Values from 1 to 3 are commonly known as "single buffering", "double buffering" and "triple buffering", respectively. Decreasing this value improves video latency at the cost of performance. The windowing system might ignore this value, in which case a warning will be printed to the logs.
 
 `low_latency`: Whether to sleep on the render thread in an attempt to prepare the visuals as close as possible to the next refresh, analogously to [NVIDIA Reflex](https://www.nvidia.com/en-us/geforce/news/reflex-low-latency-platform/). Disable if experiencing stuttering or low framerates.
 
 `validation_enabled`: Whether to enable [Vulkan validation layers](https://github.com/KhronosGroup/Vulkan-ValidationLayers). Useful for debugging graphics issues.
+
+`subpixel_rendering`: Whether to use [subpixel rendering](https://en.wikipedia.org/wiki/Subpixel_rendering) for all graphics. If the display has the expected subpixel layout, sharpness is improved at the cost of minor color fringing.
+
+`subpixel_layout`: If `subpixel_rendering` rendering is enabled, choose the subpixel layout that matches your display. Currently, the only valid value is `"RGB"`.
 
 ## `[controls]`
 
@@ -83,3 +87,5 @@ con_7k_s_analog = '03000000cf1c00004880000011010000;0;0'
 `scroll_speed`: Multiplier of the chart's initial scroll speed. It can be changed during gameplay, but it won't be saved to the config.
 
 `note_offset`: A visual vertical offset applied to all notes, in milliseconds. Can help mitigate video latency. Positive value moves notes up, negative value moves notes down.
+
+`judgment_timeout`: How quicky should judgment text (GREAT, GOOD, etc.) disappear after being shown, in milliseconds.
