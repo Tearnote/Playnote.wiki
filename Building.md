@@ -54,7 +54,7 @@ Downloaded via CMake [FetchContent](https://cmake.org/cmake/help/latest/module/F
 
 ## Building
 
-- Install requirements:
+### Install requirements
 
 Windows
 
@@ -67,18 +67,18 @@ Linux (Ubuntu 24.04 example)
 sudo apt-get install -y build-essential pkg-config ninja-build extra-cmake-modules nasm mono-devel autoconf-archive libpipewire-0.3-dev libglu1-mesa-dev libwayland-dev wayland-protocols libx11-dev libxkbcommon-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev
 ```
 
-- Clone the repository:
+### Clone the repository
 ```
 git clone https://github.com/Tearnote/Playnote
 ```
 
-- Clone vcpkg next to the Playnote repository:
+### Clone vcpkg next to the Playnote repository
 
 ```
 git clone https://github.com/microsoft/vcpkg
 ```
 
-- Bootstrap vcpkg:
+### Bootstrap vcpkg
 
 Windows
 ```
@@ -92,7 +92,7 @@ cd vcpkg
 ./bootstrap-vcpkg.sh
 ```
 
-- Configure:
+### Configure
 
 Windows
 ```
@@ -106,12 +106,12 @@ cd ../Playnote
 cmake -B build -G "Ninja Multi-Config" -DCMAKE_TOOLCHAIN_FILE=../vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 
-- Build (can replace `Release` with `Debug` or `RelWithDebInfo`):
+### Build (can replace `Release` with `Debug` or `RelWithDebInfo`)
 ```
 cmake --build build --config Release
 ```
 
-- Install:
+### Install
 ```
 cmake --install build --config Release
 ```
