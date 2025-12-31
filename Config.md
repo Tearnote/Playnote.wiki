@@ -38,10 +38,6 @@ The logging levels for each subsystem, for logs written into the console and the
 
 `validation_enabled`: Whether to enable [Vulkan validation layers](https://github.com/KhronosGroup/Vulkan-ValidationLayers). Useful for debugging graphics issues.
 
-`subpixel_rendering`: Whether to use [subpixel rendering](https://en.wikipedia.org/wiki/Subpixel_rendering) for all graphics. If the display has the expected subpixel layout, sharpness is improved at the cost of minor color fringing.
-
-`subpixel_layout`: If `subpixel_rendering` rendering is enabled, choose the subpixel layout that matches your display. Currently, the only valid value is `"RGB"`.
-
 ## `[controls]`
 
 `kb_*`: The entries here control keyboard configuration for each supported playstyle, and should be self-explanatory. The valid values are names of `KeyCode` enum values from [lib/glfw](https://github.com/Tearnote/Playnote/blob/main/src/lib/glfw.hpp).
