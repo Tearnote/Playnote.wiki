@@ -39,7 +39,7 @@ The logging levels for each subsystem, for logs written into the console and the
 `validation_enabled`: Whether to enable [Vulkan validation layers](https://github.com/KhronosGroup/Vulkan-ValidationLayers). Useful for debugging graphics issues.
 
 `subpixel_layout_override`: By default, *Playnote* queries the OS for the display's subpixel layout, and uses it for sharper rendering of all graphics. If the layout is wrong, or you don't like the minor color fringing, you can override it with this setting. Valid values are:
-- `''` (empty string): No override; asks the OS.
+- `''` (empty string): No override; asks the OS. Retrieved layout will be reported in the logs.
 - `None`: Don't use subpixel rendering.
 - `HorizontalRGB`, `HorizontalBGR`, `VerticalRGB`, `VerticalBGR`: Currently supported subpixel layouts.
 
