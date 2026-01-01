@@ -38,6 +38,11 @@ The logging levels for each subsystem, for logs written into the console and the
 
 `validation_enabled`: Whether to enable [Vulkan validation layers](https://github.com/KhronosGroup/Vulkan-ValidationLayers). Useful for debugging graphics issues.
 
+`subpixel_layout_override`: By default, *Playnote* queries the OS for the display's subpixel layout, and uses it for sharper rendering of all graphics. If the layout is wrong, or you don't like the minor color fringing, you can override the layout. Valid values are:
+- `''` (empty string): No override; asks the OS.
+- `None`: Don't use subpixel rendering.
+- `HorizontalRGB`, `HorizontalBGR`, `VerticalRGB`, `VerticalBGR`: Currently supported subpixel layouts.
+
 ## `[controls]`
 
 `kb_*`: The entries here control keyboard configuration for each supported playstyle, and should be self-explanatory. The valid values are names of `KeyCode` enum values from [lib/glfw](https://github.com/Tearnote/Playnote/blob/main/src/lib/glfw.hpp).
